@@ -1,0 +1,265 @@
+# Ukrainian translations for aiogram_bot.
+# Copyright (C) 2021 Illemius
+# This file is distributed under the same license as the aiogram_bot
+# project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2021.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: aiogram_bot 0.1\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2021-12-09 23:51+0200\n"
+"PO-Revision-Date: 2021-12-09 23:53+0200\n"
+"Last-Translator: \n"
+"Language: uk\n"
+"Language-Team: uk <LL@li.org>\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 "
+"&& (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.9.1\n"
+"X-Generator: Poedit 3.0\n"
+
+#: aiogram_bot/handlers/base.py:18
+msgid ""
+"Hello, {user}.\n"
+"Send /help if you want to read my commands list and also you can change "
+"language by sending /settings command.\n"
+"My source code: {source_url}"
+msgstr ""
+"Привіт, {user}.\n"
+"Надішли /help якщо хочеш побачити список моїх команд, або /settings якщо хочеш "
+"змінити мову.\n"
+"\n"
+"Мій код: {source_url}"
+
+#: aiogram_bot/handlers/base.py:36
+msgid "Here you can read the list of my commands:"
+msgstr "Тут описаний список моїх команд:"
+
+#: aiogram_bot/handlers/base.py:37
+msgid "{command} - Start conversation with bot"
+msgstr "{command} - Почати діалог з ботом"
+
+#: aiogram_bot/handlers/base.py:38
+msgid "{command} - Get this message"
+msgstr "{command} - Отримати дане повідомлення"
+
+#: aiogram_bot/handlers/base.py:39
+msgid "{command} - Chat or user settings"
+msgstr "{command} - Налаштування чату або профілю"
+
+#: aiogram_bot/handlers/base.py:40
+msgid "{command} - My version"
+msgstr "{command} - Моя версія"
+
+#: aiogram_bot/handlers/base.py:41
+msgid "{command} - Publish content to HasteBin"
+msgstr "{command} - Опублікувати на HasteBin"
+
+#: aiogram_bot/handlers/base.py:46
+msgid "In chats this commands list can be other"
+msgstr "В чатах список команд може відрізнятись"
+
+#: aiogram_bot/handlers/base.py:50
+msgid "Available only in groups:"
+msgstr "Доступно тільки в чатах:"
+
+#: aiogram_bot/handlers/base.py:51
+msgid "{command} - Report message to chat administrators"
+msgstr "{command} - Поскаржитись на повідомлення"
+
+#: aiogram_bot/handlers/base.py:54
+msgid "{command} - Set RO mode for user"
+msgstr "{command} - Заборонити користувачу писати в чат"
+
+#: aiogram_bot/handlers/base.py:55
+msgid "{command} - Ban user"
+msgstr "{command} - Заблокувати користувача в чаті"
+
+#: aiogram_bot/handlers/base.py:57
+msgid "In private chats this commands list can be other"
+msgstr "В приватних повідомленях цей список може відрізнятись"
+
+#: aiogram_bot/handlers/base.py:66
+msgid ""
+"My Engine:\n"
+"{aiogram}"
+msgstr ""
+"Моя версія:\n"
+"{aiogram}"
+
+#: aiogram_bot/handlers/chat_settings.py:56
+#: aiogram_bot/handlers/chat_settings.py:98
+#: aiogram_bot/handlers/chat_settings.py:147
+msgid "Invalid chat"
+msgstr "Невірний чат"
+
+#: aiogram_bot/handlers/chat_settings.py:70
+msgid "Choose chat language"
+msgstr "Обери мову для чату"
+
+#: aiogram_bot/handlers/chat_settings.py:102
+#: aiogram_bot/handlers/chat_settings.py:151
+msgid "You cannot change settings of this chat!"
+msgstr "Ти не можеш міняти налаштування цього чату!"
+
+#: aiogram_bot/handlers/chat_settings.py:114
+msgid "Language changed to {new_language}"
+msgstr "Мову змінено на {new_language}"
+
+#: aiogram_bot/handlers/chat_settings.py:124
+msgid "Do not disturb mode reconfigured"
+msgstr "Налаштування режиму \"Не турбувати\" змінено"
+
+#: aiogram_bot/handlers/chat_settings.py:137
+msgid "Settings saved"
+msgstr "Налаштування збережено"
+
+#: aiogram_bot/handlers/chat_settings.py:167
+msgid "Invalid property"
+msgstr "Невірний параметр"
+
+#: aiogram_bot/handlers/chat_settings.py:169
+#, fuzzy
+msgid "Settings updated"
+msgstr "Налаштування збережено"
+
+#: aiogram_bot/handlers/hastebin.py:30
+msgid "Content to move is too short!"
+msgstr "Повідомлення занадто коротке для перенесення!"
+
+#: aiogram_bot/handlers/hastebin.py:36
+msgid ""
+"Message originally posted by {author} was moved to {url} service\n"
+"Content size: {size} bytes"
+msgstr ""
+"Повідомлення від {author} переміщено на {url}\n"
+"Розмір: {size} байт"
+
+#: aiogram_bot/handlers/new_chat_members.py:72
+msgid "I'm bot"
+msgstr "Я кремлебот"
+
+#: aiogram_bot/handlers/new_chat_members.py:73
+msgid "I'm pet"
+msgstr "Я свинособака"
+
+#: aiogram_bot/handlers/new_chat_members.py:75
+msgid "I'm spammer"
+msgstr "Я полуниця"
+
+#: aiogram_bot/handlers/new_chat_members.py:78
+msgid "I'm scammer"
+msgstr "Я русский корабль"
+
+#: aiogram_bot/handlers/new_chat_members.py:84
+msgid "I'm human"
+msgstr "Я людина"
+
+#: aiogram_bot/handlers/new_chat_members.py:87
+msgid ""
+"{users}, Welcome to the chat. \n"
+"Please confirm that you are a human. User filter is enabled in this chat, so if "
+"you don't answer my question, I will be forced to remove you from this chat."
+msgstr ""
+"Вітаю, {users}.\n"
+"Будь ласка, підтверди що ти людина. В цьому чаті ввімкнуто фільтр нових "
+"користувачів, отже, якщо ти не дасиш відповідь на моє запитання, я буду "
+"змушений вигнати тебе з чату."
+
+#: aiogram_bot/handlers/new_chat_members.py:123
+msgid "This message is not for you!"
+msgstr "Це повідомлення не для тебе!"
+
+#: aiogram_bot/handlers/new_chat_members.py:126
+msgid "Good answer!"
+msgstr "Гарна відповідь!"
+
+#: aiogram_bot/handlers/new_chat_members.py:133
+msgid "Bad answer."
+msgstr "Погана відповідь."
+
+#: aiogram_bot/handlers/simple_admin.py:50
+msgid ""
+"Channel {channel} was permanently banned and the channel owner will no longer "
+"be able to send messages here on behalf of any of his channels."
+msgstr ""
+"Канал {channel} заблоковано, його власник більше не зможе писати від імені "
+"своїх каналів в цьому чаті."
+
+#: aiogram_bot/handlers/simple_admin.py:86
+msgid "<b>Read-only</b> activated for user {user}. Duration: {duration}"
+msgstr "Користувачу {user} <b>заборонено писати</b> в чаті на {duration}"
+
+#: aiogram_bot/handlers/simple_admin.py:121
+msgid "User {user} <b>banned</b> for {duration}"
+msgstr "Користувача {user} <b>заблоковано</b> на {duration}"
+
+#: aiogram_bot/handlers/simple_admin.py:150
+msgid ""
+"Please use this command is only in reply to message what do you want to report "
+"and this message will be reported to chat administrators."
+msgstr ""
+"Будь ласка, використовуй дану команду тільки у відповідь на інше повідомлення і "
+"я повідомлю про нього адміністрації чату."
+
+#: aiogram_bot/handlers/simple_admin.py:157
+msgid "[ALERT] User {user} is reported message in chat {chat}."
+msgstr "🔥 Користувач {user} кличе адміністрацію в чаті {chat}."
+
+#: aiogram_bot/handlers/simple_admin.py:179
+msgid "This message is reported to chat administrators."
+msgstr "Я повідомим адміністрацію чату про це повідомлення."
+
+#: aiogram_bot/handlers/simple_admin.py:191
+msgid "User {user} leave this chat..."
+msgstr "Користувач {user} покинув цей чат..."
+
+#: aiogram_bot/handlers/simple_admin.py:227
+msgid "Channel {channel} allowed in this chat"
+msgstr "Канал {channel} заблоковано у цьому чаті"
+
+#: aiogram_bot/handlers/superuser.py:25
+msgid "Successful changed is_superuser to {is_superuser} for user {user}"
+msgstr "Успішно встановлено is_superuser на {is_superuser} для користувача {user}"
+
+#: aiogram_bot/handlers/superuser.py:30
+msgid "Failed to set is_superuser to {is_superuser} for user {user}"
+msgstr "Не вдалось встановити is_superuser на {is_superuser} користувачу {user}"
+
+#: aiogram_bot/utils/chat_settings.py:29
+msgid "Settings for chat {chat_title}"
+msgstr "Налаштування чату {chat_title}"
+
+#: aiogram_bot/utils/chat_settings.py:34
+msgid "{status} Join filter"
+msgstr "{status} Фільтр входу"
+
+#: aiogram_bot/utils/chat_settings.py:44
+msgid "{status} Ban channels"
+msgstr "{status} Блокувати канали"
+
+#: aiogram_bot/utils/chat_settings.py:54
+msgid "{status} Delete channel messages"
+msgstr "{status} Видаляти повідомлення каналів"
+
+#: aiogram_bot/utils/chat_settings.py:64 aiogram_bot/utils/chat_settings.py:102
+msgid "{flag} Language"
+msgstr "{flag} Мова"
+
+#: aiogram_bot/utils/chat_settings.py:74 aiogram_bot/utils/chat_settings.py:110
+msgid "Done"
+msgstr "Завершити"
+
+#: aiogram_bot/utils/chat_settings.py:87
+msgid "Personal settings"
+msgstr "Персональні налаштування"
+
+#: aiogram_bot/utils/chat_settings.py:92
+msgid "{status} Do not disturb"
+msgstr "{status} Не турбувати"
+
+#~ msgid "Join filter re-configured"
+#~ msgstr "Фільтр входу користувачів переналаштовано"
